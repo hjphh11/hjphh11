@@ -10,8 +10,7 @@
 
 ## 你好，我是清吾
 
-在 [qingwu.ink](https://www.qingwu.ink) 守着一间暖色的小屋——**写技术，也记生活**。<br>
-白天上学，晚上把博客一页页改成自己喜欢的样子：配色、动效、字体，全按自己的口味慢慢调。
+在 [qingwu.ink](https://www.qingwu.ink) 守着一间暖色的小屋——是一个用ai开发项目的普通人
 
 <img src="./assets/tech.svg" width="100%" alt="Astro、TypeScript、React、Tailwind CSS、Node.js、Kotlin、Jetpack Compose、Linux">
 
