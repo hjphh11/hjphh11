@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="64" viewBox="0 0 890 64" role="img" aria-label="Astro、TypeScript、React、Tailwind CSS、Node.js、Kotlin、Jetpack Compose、Linux">
+  <g>
+    <rect x="8" y="10" width="91" height="44" rx="22" fill="#fffbf8"/>
+    <rect x="8.7" y="10.7" width="89.6" height="42.6" rx="21.3" fill="none" stroke="#c23a55" stroke-opacity=".24" stroke-width="1.4"/>
+    <rect x="15" y="20" width="24" height="24" rx="8" fill="#c23a55"/>
+    <text x="27" y="37" text-anchor="middle" font-family='"SF Mono","JetBrains Mono","Cascadia Mono",Consolas,monospace' font-size="14" font-weight="700" letter-spacing="-0.3" fill="#ffffff">A</text>
+    <text x="46" y="37" font-family='"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif' font-size="15" fill="#4a3728">Astro</text>
+  </g>
+  <g>
+    <rect x="105" y="10" width="127" height="44" rx="22" fill="#fffbf8"/>
+    <rect x="105.7" y="10.7" width="125.6" height="42.6" rx="21.3" fill="none" stroke="#c23a55" stroke-opacity=".24" stroke-width="1.4"/>
+    <rect x="112" y="20" width="24" height="24" rx="8" fill="#8b5a3c"/>
+    <text x="124" y="36.1" text-anchor="middle" font-family='"SF Mono","JetBrains Mono","Cascadia Mono",Consolas,monospace' font-size="11.5" font-weight="700" letter-spacing="-0.3" fill="#ffffff">TS</text>
+    <text x="143" y="37" font-family='"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif' font-size="15" fill="#4a3728">TypeScript</text>
+  </g>
+  <g>
+    <rect x="238" y="10" width="92" height="44" rx="22" fill="#fffbf8"/>
+    <rect x="238.7" y="10.7" width="90.6" height="42.6" rx="21.3" fill="none" stroke="#c23a55" stroke-opacity=".24" stroke-width="1.4"/>
+    <rect x="245" y="20" width="24" height="24" rx="8" fill="#e8b04b"/>
+    <g transform="translate(257,32)" fill="none" stroke="#4a3728" stroke-width="1.4">
+        <ellipse rx="8.6" ry="3.5" transform="rotate(-28)"/>
+        <ellipse rx="8.6" ry="3.5" transform="rotate(32)"/>
+        <ellipse rx="8.6" ry="3.5" transform="rotate(92)"/>
+        <circle r="1.6" fill="#4a3728" stroke="none"/>
+      </g>
+    <text x="276" y="37" font-family='"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif' font-size="15" fill="#4a3728">React</text>
+  </g>
+  <g>
+    <rect x="336" y="10" width="110" height="44" rx="22" fill="#fffbf8"/>
+    <rect x="336.7" y="10.7" width="108.6" height="42.6" rx="21.3" fill="none" stroke="#c23a55" stroke-opacity=".24" stroke-width="1.4"/>
+    <rect x="343" y="20" width="24" height="24" rx="8" fill="#f6a5b8"/>
+    <text x="355" y="36.1" text-anchor="middle" font-family='"SF Mono","JetBrains Mono","Cascadia Mono",Consolas,monospace' font-size="11.5" font-weight="700" letter-spacing="-0.3" fill="#6d2233">tw</text>
+    <text x="374" y="37" font-family='"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif' font-size="15" fill="#4a3728">Tailwind</text>
+  </g>
+  <g>
+    <rect x="452" y="10" width="107" height="44" rx="22" fill="#fffbf8"/>
+    <rect x="452.7" y="10.7" width="105.6" height="42.6" rx="21.3" fill="none" stroke="#c23a55" stroke-opacity=".24" stroke-width="1.4"/>
+    <rect x="459" y="20" width="24" height="24" rx="8" fill="#4a3728"/>
+    <text x="471" y="36.1" text-anchor="middle" font-family='"SF Mono","JetBrains Mono","Cascadia Mono",Consolas,monospace' font-size="11.5" font-weight="700" letter-spacing="-0.3" fill="#ffffff">JS</text>
+    <text x="490" y="37" font-family='"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif' font-size="15" fill="#4a3728">Node.js</text>
+  </g>
+  <g>
+    <rect x="565" y="10" width="94" height="44" rx="22" fill="#fffbf8"/>
+    <rect x="565.7" y="10.7" width="92.6" height="42.6" rx="21.3" fill="none" stroke="#c23a55" stroke-opacity=".24" stroke-width="1.4"/>
+    <rect x="572" y="20" width="24" height="24" rx="8" fill="#c23a55"/>
+    <text x="584" y="37" text-anchor="middle" font-family='"SF Mono","JetBrains Mono","Cascadia Mono",Consolas,monospace' font-size="14" font-weight="700" letter-spacing="-0.3" fill="#ffffff">K</text>
+    <text x="603" y="37" font-family='"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif' font-size="15" fill="#4a3728">Kotlin</text>
+  </g>
+  <g>
+    <rect x="665" y="10" width="121" height="44" rx="22" fill="#fffbf8"/>
+    <rect x="665.7" y="10.7" width="119.6" height="42.6" rx="21.3" fill="none" stroke="#c23a55" stroke-opacity=".24" stroke-width="1.4"/>
+    <rect x="672" y="20" width="24" height="24" rx="8" fill="#8b5a3c"/>
+    <text x="684" y="36.1" text-anchor="middle" font-family='"SF Mono","JetBrains Mono","Cascadia Mono",Consolas,monospace' font-size="11.5" font-weight="700" letter-spacing="-0.3" fill="#ffffff">JC</text>
+    <text x="703" y="37" font-family='"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif' font-size="15" fill="#4a3728">Compose</text>
+  </g>
+  <g>
+    <rect x="792" y="10" width="90" height="44" rx="22" fill="#fffbf8"/>
+    <rect x="792.7" y="10.7" width="88.6" height="42.6" rx="21.3" fill="none" stroke="#c23a55" stroke-opacity=".24" stroke-width="1.4"/>
+    <rect x="799" y="20" width="24" height="24" rx="8" fill="#e8b04b"/>
+    <text x="811" y="36.1" text-anchor="middle" font-family='"SF Mono","JetBrains Mono","Cascadia Mono",Consolas,monospace' font-size="11.5" font-weight="700" letter-spacing="-0.3" fill="#4a3728">>_</text>
+    <text x="830" y="37" font-family='"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif' font-size="15" fill="#4a3728">Linux</text>
+  </g>
+</svg>

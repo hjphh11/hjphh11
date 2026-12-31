@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="134" viewBox="0 0 900 134" role="img" aria-label="慢慢写，慢慢改 · 小屋的灯一直亮着">
+  <defs>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffcf8a" stop-opacity=".55"/>
+      <stop offset=".55" stop-color="#f3b76a" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#f3b76a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe2b3"/>
+      <stop offset="1" stop-color="#ef9a66"/>
+    </linearGradient>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c23a55" stop-opacity="0"/>
+      <stop offset="1" stop-color="#c23a55" stop-opacity=".32"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#c23a55" stop-opacity="0"/>
+      <stop offset="1" stop-color="#c23a55" stop-opacity=".32"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffbf7"/>
+      <stop offset="1" stop-color="#fdf0e7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 底板：自带暖色，深色主题下也读得清 -->
+  <rect width="900" height="134" rx="26" fill="url(#plate)"/>
+  <rect x="0.8" y="0.8" width="898.4" height="132.4" rx="25.2" fill="none" stroke="#c23a55" stroke-opacity=".16" stroke-width="1.6"/>
+
+  <!-- 灯笼 -->
+  <g class="swing">
+    <circle cx="450" cy="44" r="56" fill="url(#glow)"/>
+    <line x1="450" y1="0" x2="450" y2="16" stroke="#8b5a3c" stroke-opacity=".5" stroke-width="2"/>
+    <rect x="432" y="14" width="36" height="52" rx="18" fill="url(#body)"/>
+    <path d="M442 16 C 439 30 439 50 442 64 M450 15 V66 M458 16 C 461 30 461 50 458 64" fill="none" stroke="#c23a55" stroke-opacity=".28" stroke-width="1.4"/>
+    <rect x="438" y="10" width="24" height="7" rx="3.5" fill="#c23a55"/>
+    <rect x="438" y="63" width="24" height="7" rx="3.5" fill="#c23a55"/>
+    <circle cx="450" cy="75" r="2.6" fill="#e8b04b"/>
+    <path d="M445 78 L442 92 M450 78 V95 M455 78 L458 92" fill="none" stroke="#c23a55" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- 两侧细线 -->
+  <rect x="60" y="110" width="190" height="1.6" fill="url(#fadeL)"/>
+  <rect x="650" y="110" width="190" height="1.6" fill="url(#fadeR)"/>
+  <circle cx="252" cy="110.8" r="2.2" fill="#c23a55" opacity=".4"/>
+  <circle cx="648" cy="110.8" r="2.2" fill="#c23a55" opacity=".4"/>
+
+  <text x="450" y="116" text-anchor="middle" font-family='"Songti SC","STSong","Noto Serif CJK SC","Noto Serif SC","Source Han Serif SC","SimSun",serif' font-size="16" letter-spacing="2.5" fill="#8b5a3c" fill-opacity=".9">慢慢写，慢慢改 · 小屋的灯一直亮着</text>
+
+  <style>
+    .swing{transform-origin:450px 0px;animation:swing 6.5s ease-in-out infinite alternate}
+    @keyframes swing{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+    @media (prefers-reduced-motion: reduce){.swing{animation:none}}
+  </style>
+</svg>

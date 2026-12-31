@@ -1,0 +1,40 @@
+name: 更新最近文章
+
+on:
+  schedule:
+    # 每天北京时间 06:24 拉一次小屋的 RSS
+    - cron: '24 22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update-posts.mjs'
+      - '.github/workflows/update-posts.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  posts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 抓取 RSS 并更新 README
+        run: node scripts/update-posts.mjs
+
+      - name: 有变化就提交
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README 没有变化"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: 同步小屋的最近文章"
+          git push
