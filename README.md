@@ -41,11 +41,11 @@
 ## 最近写的
 
 <!-- posts:start -->
+- **01.01** ｜ [长亭手机版软件来了](https://www.qingwu.ink/blog/changting-android)
 - **12.17** ｜ [这次，直接来波大的](https://www.qingwu.ink/blog/cabin-rebuild)
 - **12.15** ｜ [给友文开了一个窗户](https://www.qingwu.ink/blog/friend-window)
 - **11.24** ｜ [把后端从边缘搬回一台小机器](https://www.qingwu.ink/blog/backend-on-my-own-machine)
 - **11.24** ｜ [403 不是 404：一次构建中断，让整站看起来挂了](https://www.qingwu.ink/blog/build-failure-403)
-- **11.23** ｜ [没有逐字时间戳，也能一个字一个字地唱](https://www.qingwu.ink/blog/lyrics-follow-the-singing)
 <!-- posts:end -->
 
 [全部文章](https://www.qingwu.ink/blog/)　·　[友文](https://www.qingwu.ink/links/posts/)　·　[RSS](https://www.qingwu.ink/rss.xml)
